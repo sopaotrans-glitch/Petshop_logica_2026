@@ -10,7 +10,7 @@ programa
     funcao inicio()
     {
   inteiro opcao
-enquanto (verdadeiro)
+enquanto (verdadeiro) 
   {
     escreva("\n","== SISTEMA PET SHOP ==","\n")
     escreva("1 - Cadastrar pet","\n")
