@@ -285,6 +285,6 @@ enquanto (verdadeiro)
    }
    escreva("\n===== RELATORIO FINANCEIRO =====\n")
    escreva("Servicos concluidos: ", concluidos, "\n")
-   escreva("Receita total: R$ ", receita, "\n")
+   escreva("Receita total: R$ ", receita, "\n") 
     }
 }
