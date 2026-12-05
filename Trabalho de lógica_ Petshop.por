@@ -20,7 +20,7 @@ enquanto (verdadeiro)
     escreva("6 - Concluir servico","\n")
     escreva("7 - Relatorio financeiro","\n")
     escreva("0 - Sair","\n")
-    escreva("Escolha uma opcao: ")
+    escreva("Escolha uma opcao: ") 
      leia(opcao)
    se (opcao == 1)  {
      cadastrarPet() 
