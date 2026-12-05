@@ -238,7 +238,7 @@ enquanto (verdadeiro)
   se (numero < 0 ou numero >= totalAtendimentos)
    {
     escreva("Atendimento invalido!\n")
-     retorne
+     retorne 
       }
   se (situacao[numero] == "Agendado")
  {
