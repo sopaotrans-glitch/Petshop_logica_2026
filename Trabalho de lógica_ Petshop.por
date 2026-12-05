@@ -4,7 +4,7 @@ programa
     cadeia servico[10], data[10], horario[10], situacao[10]
     inteiro petAtendimento[10], espaco[10]
     real valor[10]
-    inteiro totalPets = 0
+    inteiro totalPets = 0 
     inteiro totalAtendimentos = 0
 
     funcao inicio()
